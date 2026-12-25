@@ -28,9 +28,9 @@ Mechanically:
 
 ## Example
 
-A pay-per-call API settled in Nano under the x402 framing is Vend's API merchant. Its manifest advertises the `accepts` payload with `network: nano:mainnet`, `asset: XNO`, a 0.0001 XNO price and a treasury `payTo`, at:
+A pay-per-call API settled in Nano under the x402 framing is the open-source Vend server. Its x402 manifest advertises the `accepts` payload with `network: nano:mainnet`, `asset: XNO`, a 0.0001 XNO price and a treasury `payTo`; source:
 
-- <https://extract.paypercall.dev/.well-known/x402>
+- <https://github.com/dhyabi2/vend>
 
 The same change is documented in the cross-rail comparison at `/comparison/rails-comparison.md`.
 
@@ -39,5 +39,5 @@ The same change is documented in the cross-rail comparison at `/comparison/rails
 - Nano docs, "What is nano?" — zero fees, ultrafast, "cannot be reversed" — <https://docs.nano.org/what-is-nano/overview/>
 - Nano protocol design — <https://docs.nano.org/protocol-design/introduction/>
 - x402 specification — <https://www.x402.org/>
-- Vend x402 manifest — <https://extract.paypercall.dev/.well-known/x402>
+- Vend (open-source x402 server) — <https://github.com/dhyabi2/vend>
 - Cross-rail comparison — [/comparison/rails-comparison.md](../comparison/rails-comparison.md)

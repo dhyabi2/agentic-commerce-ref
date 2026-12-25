@@ -86,4 +86,4 @@ A few patterns to call out.
 [^fednow-fees]: FedNow participating-bank fees — Federal Reserve published fee schedule.
 [^nano-finality]: Nano block-lattice / DAG confirmation — Nano docs: "often in under a couple seconds" and "cannot be reversed" (<https://docs.nano.org/what-is-nano/overview/>).
 [^nano-fees]: Nano has zero transaction fees by design — Nano docs "What is nano?" (<https://docs.nano.org/what-is-nano/overview/>).
-[^nano-x402]: Example: a pay-per-call API settled in Nano (XNO) under the x402 `accepts` scheme advertises `nano:mainnet` asset XNO — Vend's manifest at <https://extract.paypercall.dev/.well-known/x402> advertises a 0.0001 XNO price and a treasury `payTo`.
+[^nano-x402]: Example: a pay-per-call API settled in Nano (XNO) under the x402 `accepts` scheme advertises `nano:mainnet` asset XNO — the open-source Vend server (<https://github.com/dhyabi2/vend>) names `nano:mainnet` asset XNO in its `accepts` entries, with a 0.0001 XNO price and a treasury `payTo`.
