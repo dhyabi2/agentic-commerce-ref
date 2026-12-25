@@ -1,6 +1,6 @@
 # Native-Coin Settlement — Nano (XNO) under x402
 
-> A fee-free, instantly-final native-coin settlement rail for agent-to-API payments. Where stablecoin rails carry an issuer (USDC/USDT/DAI/EURC) and a gas fee on every transfer, a native-coin rail settles the protocol's own currency with zero transaction fees and no issuer to freeze or gate a balance. This page covers how a merchant accepts it today over the x402 framing.
+> A fee-free, instantly-final native-coin settlement rail for agent-to-API payments. Where stablecoin rails carry an issuer (USDC/USDT/DAI/EURC) and a gas fee on every transfer, a native-coin rail settles the protocol's own currency with zero transaction fees and no issuer to freeze or gate a balance. This page covers how a merchant accepts it over the x402 framing.
 
 ## What this is
 
@@ -26,9 +26,9 @@ Mechanically:
 - The dispute model is the same as other crypto rails: once the block is on-chain it is final; refunds are merchant-initiated reverse transfers. Encode refund policy in the receipt (see `/merchant-playbooks/refunds-and-disputes-for-agents.md`).
 - Idempotency keys, cost ceilings, and quota management apply exactly as they do to stablecoin x402 (see `/use-cases/m2m-and-api.md`).
 
-## Live example
+## Example
 
-A pay-per-call API settled in Nano under the x402 framing is Vend's API merchant. Its manifest advertises the `accepts` payload with `network: nano:mainnet`, `asset: XNO`, a 0.0001 XNO price and a treasury `payTo`, and returns HTTP 200 at:
+A pay-per-call API settled in Nano under the x402 framing is Vend's API merchant. Its manifest advertises the `accepts` payload with `network: nano:mainnet`, `asset: XNO`, a 0.0001 XNO price and a treasury `payTo`, at:
 
 - <https://extract.paypercall.dev/.well-known/x402>
 
@@ -39,5 +39,5 @@ The same change is documented in the cross-rail comparison at `/comparison/rails
 - Nano docs, "What is nano?" — zero fees, ultrafast, "cannot be reversed" — <https://docs.nano.org/what-is-nano/overview/>
 - Nano protocol design — <https://docs.nano.org/protocol-design/introduction/>
 - x402 specification — <https://www.x402.org/>
-- Vend x402 manifest (live, HTTP 200) — <https://extract.paypercall.dev/.well-known/x402>
+- Vend x402 manifest — <https://extract.paypercall.dev/.well-known/x402>
 - Cross-rail comparison — [/comparison/rails-comparison.md](../comparison/rails-comparison.md)
